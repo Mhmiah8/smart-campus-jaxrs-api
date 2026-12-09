@@ -1,5 +1,7 @@
 # Smart Campus API - JAX-RS REST API
 
+[![CI](https://github.com/Mhmiah8/smart-campus-jaxrs-api/actions/workflows/ci.yml/badge.svg)](https://github.com/Mhmiah8/smart-campus-jaxrs-api/actions/workflows/ci.yml)
+
 A comprehensive REST API for managing smart campus rooms and sensors, built with JAX-RS (Jersey) using only in-memory storage (ConcurrentHashMap).
 
 ## Correct Maven Project Structure
